@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Lado Humano de las Organizaciones - Infografía</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome para íconos corporativos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        corporate: {
+                            dark: '#0f172a', // slate-900
+                            primary: '#1e3a8a', // blue-900
+                            secondary: '#3b82f6', // blue-500
+                            light: '#f8fafc', // slate-50
+                            accent: '#cbd5e1' // slate-300
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .timeline-line { width: 4px; background-color: #cbd5e1; position: absolute; top: 0; bottom: 0; left: 50%; transform: translateX(-50%); }
+        @media (max-width: 768px) {
+            .timeline-line { left: 24px; }
+            .timeline-item { width: 100% !important; padding-left: 64px !important; padding-right: 0 !important; text-align: left !important; }
+            .timeline-dot { left: 24px !important; }
+        }
+        .fade-in { animation: fadeIn 1s ease-in-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body class="bg-corporate-light text-slate-800 antialiased selection:bg-corporate-secondary selection:text-white">
+
+    <!-- HEADER / TESIS PRINCIPAL -->
+    <header class="bg-corporate-dark text-white py-16 px-6 relative overflow-hidden shadow-xl">
+        <div class="absolute top-0 right-0 opacity-10 transform translate-x-1/4 -translate-y-1/4">
+            <i class="fas fa-network-wired text-9xl"></i>
+        </div>
+        <div class="max-w-5xl mx-auto relative z-10 text-center fade-in">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4 tracking-tight">El Lado Humano de las Organizaciones</h1>
+            <h2 class="text-xl md:text-2xl text-corporate-accent mb-6">Teoría X y Teoría Y de Douglas McGregor</h2>
+            
+            <!-- Etiqueta de Autoría -->
+            <div class="inline-block bg-corporate-secondary/20 border border-corporate-secondary/50 rounded-full px-5 py-2 mb-8 text-sm md:text-base font-semibold text-white shadow-sm">
+                <i class="fas fa-user-graduate mr-2"></i> Realizada por: Jean Paul Bernal Rodriguez
+            </div>
+            
+            <div class="bg-white/10 backdrop-blur-sm border border-white/20 p-6 md:p-8 rounded-xl shadow-lg text-left">
+                <div class="flex items-start gap-4">
+                    <i class="fas fa-quote-left text-3xl text-corporate-secondary mt-1"></i>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-2 text-white">Tesis Principal</h3>
+                        <p class="text-slate-200 leading-relaxed mb-4">
+                            En la base de toda decisión o acción gerencial existen supuestos implícitos sobre la naturaleza y la conducta humana. La administración tradicional ha operado bajo premisas erróneas sobre la motivación humana (Teoría X), confundiendo los síntomas de la insatisfacción con la naturaleza inherente del ser humano.
+                        </p>
+                        <p class="text-slate-200 leading-relaxed font-semibold text-corporate-secondary">
+                            Para lograr la eficacia organizacional, es imperativo transitar hacia un modelo apoyado por las ciencias sociales (Teoría Y) basado en el principio de integración.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- EL CONTEXTO HISTÓRICO (Timeline) -->
+    <section class="py-16 px-6 bg-white border-b border-slate-200">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-corporate-primary mb-2">Contexto Histórico y Eventos</h2>
+                <p class="text-slate-500">La evolución del pensamiento gerencial a través del tiempo</p>
+            </div>
+
+            <div class="relative relative pt-10 pb-10">
+                <div class="timeline-line hidden md:block"></div>
+                
+                <!-- 1920 -->
+                <div class="relative flex items-center justify-between mb-12 md:mb-8 timeline-item w-full md:w-1/2 md:pr-12 text-right md:ml-0">
+                    <div class="absolute left-6 md:left-full md:-translate-x-1/2 w-6 h-6 rounded-full bg-corporate-secondary border-4 border-white shadow timeline-dot z-10"></div>
+                    <div class="bg-corporate-light p-6 rounded-lg shadow-md border border-slate-100 w-full ml-12 md:ml-0 hover:shadow-lg transition">
+                        <h4 class="font-bold text-xl text-corporate-primary mb-1">Década de 1920</h4>
+                        <p class="text-sm text-slate-600">Inicio del periodo desde el cual se miden los progresos esenciales en las estrategias gerenciales, administración de personal y relaciones laborales.</p>
+                    </div>
+                </div>
+
+                <!-- 1930 -->
+                <div class="relative flex items-center justify-between mb-12 md:mb-8 timeline-item w-full md:w-1/2 md:pl-12 text-left md:ml-auto">
+                    <div class="absolute left-6 md:left-0 md:-translate-x-1/2 w-6 h-6 rounded-full bg-corporate-secondary border-4 border-white shadow timeline-dot z-10"></div>
+                    <div class="bg-corporate-light p-6 rounded-lg shadow-md border border-slate-100 w-full ml-12 md:ml-0 hover:shadow-lg transition">
+                        <h4 class="font-bold text-xl text-corporate-primary mb-1">Década de 1930</h4>
+                        <p class="text-sm text-slate-600">Durante la Gran Depresión, la gerencia enfrentó presiones que derivaron en animadversión pública y sindicalización. La legislación del <em>New Deal</em> ayudó a amortiguar el desempleo y garantizar necesidades básicas.</p>
+                    </div>
+                </div>
+
+                <!-- Último cuarto -->
+                <div class="relative flex items-center justify-between mb-12 md:mb-8 timeline-item w-full md:w-1/2 md:pr-12 text-right md:ml-0">
+                    <div class="absolute left-6 md:left-full md:-translate-x-1/2 w-6 h-6 rounded-full bg-corporate-secondary border-4 border-white shadow timeline-dot z-10"></div>
+                    <div class="bg-corporate-light p-6 rounded-lg shadow-md border border-slate-100 w-full ml-12 md:ml-0 hover:shadow-lg transition">
+                        <h4 class="font-bold text-xl text-corporate-primary mb-1">Último Cuarto de Siglo</h4>
+                        <p class="text-sm text-slate-600">Avances significativos en ciencias sociales permitieron formular los supuestos de la Teoría Y, mejorando el trato humanitario y las condiciones laborales.</p>
+                    </div>
+                </div>
+
+                <!-- 1957 -->
+                <div class="relative flex items-center justify-between timeline-item w-full md:w-1/2 md:pl-12 text-left md:ml-auto">
+                    <div class="absolute left-6 md:left-0 md:-translate-x-1/2 w-6 h-6 rounded-full bg-corporate-secondary border-4 border-white shadow timeline-dot z-10"></div>
+                    <div class="bg-corporate-light p-6 rounded-lg shadow-md border border-slate-100 w-full ml-12 md:ml-0 hover:shadow-lg transition">
+                        <h4 class="font-bold text-xl text-corporate-primary mb-1">Recesión de 1957-1958</h4>
+                        <p class="text-sm text-slate-600">Puso fin a diez años de "gerencia blanda" y evidenció el retorno a prácticas coercitivas centralizadas, validando la permanencia estructural de la Teoría X.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EL CONFLICTO CENTRAL: X vs Y -->
+    <section class="py-16 px-6 bg-slate-100 border-b border-slate-200">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-corporate-primary mb-2">El Contraste de Supuestos</h2>
+                <p class="text-slate-500">Dos visiones opuestas sobre la naturaleza humana en el trabajo</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- TEORIA X -->
+                <div class="bg-white rounded-xl shadow-lg border-t-8 border-slate-600 overflow-hidden transform hover:-translate-y-1 transition duration-300">
+                    <div class="p-8">
+                        <div class="flex items-center gap-4 mb-6">
+                            <div class="bg-slate-100 p-4 rounded-full text-slate-600">
+                                <i class="fas fa-industry text-2xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-slate-800">Teoría X</h3>
+                        </div>
+                        <p class="text-sm font-semibold text-slate-500 uppercase tracking-wide mb-6">El Punto de Vista Tradicional</p>
+                        
+                        <ul class="space-y-6">
+                            <li class="flex items-start gap-4">
+                                <i class="fas fa-times-circle text-slate-400 mt-1"></i>
+                                <div>
+                                    <h4 class="font-bold text-slate-700">Repugnancia al trabajo</h4>
+                                    <p class="text-sm text-slate-600">"El ser humano ordinario siente una repugnancia intrínseca hacia el trabajo y lo evitará siempre que pueda".</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-4">
+                                <i class="fas fa-lock text-slate-400 mt-1"></i>
+                                <div>
+                                    <h4 class="font-bold text-slate-700">Necesidad de Coerción</h4>
+                                    <p class="text-sm text-slate-600">Las personas deben ser obligadas, controladas, dirigidas y amenazadas con castigos para alcanzar los objetivos de la organización.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-4">
+                                <i class="fas fa-shield-alt text-slate-400 mt-1"></i>
+                                <div>
+                                    <h4 class="font-bold text-slate-700">Búsqueda de Seguridad</h4>
+                                    <p class="text-sm text-slate-600">El hombre promedio prefiere ser dirigido, soslaya responsabilidades, tiene poca ambición y desea su seguridad por encima de todo.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- TEORIA Y -->
+                <div class="bg-white rounded-xl shadow-lg border-t-8 border-corporate-secondary overflow-hidden transform hover:-translate-y-1 transition duration-300">
+                    <div class="p-8">
+                        <div class="flex items-center gap-4 mb-6">
+                            <div class="bg-blue-50 p-4 rounded-full text-corporate-secondary">
+                                <i class="fas fa-lightbulb text-2xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-corporate-primary">Teoría Y</h3>
+                        </div>
+                        <p class="text-sm font-semibold text-corporate-secondary uppercase tracking-wide mb-6">El Enfoque de las Ciencias Sociales</p>
+                        
+                        <ul class="space-y-6">
+                            <li class="flex items-start gap-4">
+                                <i class="fas fa-check-circle text-corporate-secondary mt-1"></i>
+                                <div>
+                                    <h4 class="font-bold text-slate-700">El Trabajo como Actividad Natural</h4>
+                                    <p class="text-sm text-slate-600">"La aplicación de esfuerzo físico y mental en el trabajo es tan natural como jugar o descansar".</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-4">
+                                <i class="fas fa-compass text-corporate-secondary mt-1"></i>
+                                <div>
+                                    <h4 class="font-bold text-slate-700">Autocontrol y Compromiso</h4>
+                                    <p class="text-sm text-slate-600">El hombre debe dirigirse y controlarse a sí mismo en servicio de los objetivos con cuya realización se compromete.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-4">
+                                <i class="fas fa-brain text-corporate-secondary mt-1"></i>
+                                <div>
+                                    <h4 class="font-bold text-slate-700">Potencial Intelectual</h4>
+                                    <p class="text-sm text-slate-600">La capacidad de desarrollar la imaginación, ingenio y capacidad creadora está ampliamente distribuida en la población, no es exclusiva de unos pocos.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONCEPTOS CLAVE -->
+    <section class="py-16 px-6 bg-white border-b border-slate-200">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-corporate-primary mb-10 text-center">Definiciones Fundamentales</h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Concept 1 -->
+                <div class="bg-corporate-light p-6 rounded-xl border border-slate-200 hover:border-corporate-secondary transition">
+                    <div class="text-corporate-secondary mb-4"><i class="fas fa-sitemap text-3xl"></i></div>
+                    <h3 class="font-bold text-lg mb-2">Principio Escalar</h3>
+                    <p class="text-sm text-slate-600">"El principio axial de la organización que se deriva de la teoría X es el de la dirección y el control ejercidos por medio de la autoridad".</p>
+                </div>
+                <!-- Concept 2 -->
+                <div class="bg-corporate-light p-6 rounded-xl border border-slate-200 hover:border-corporate-secondary transition">
+                    <div class="text-corporate-secondary mb-4"><i class="fas fa-hands-helping text-3xl"></i></div>
+                    <h3 class="font-bold text-lg mb-2">Principio de Integración</h3>
+                    <p class="text-sm text-slate-600">Creación de condiciones que permiten a los miembros de la organización alcanzar sus propios objetivos encaminando sus esfuerzos hacia el éxito de la empresa (Teoría Y).</p>
+                </div>
+                <!-- Concept 3 -->
+                <div class="bg-corporate-light p-6 rounded-xl border border-slate-200 hover:border-corporate-secondary transition">
+                    <div class="text-corporate-secondary mb-4"><i class="fas fa-carrot text-3xl"></i></div>
+                    <h3 class="font-bold text-lg mb-2">Teoría del "Pan y Palo"</h3>
+                    <p class="text-sm text-slate-600">Sistema ineficaz basado en compensaciones (pan) y amenazas (palo). Falla cuando el hombre tiene cubierta su subsistencia y busca necesidades superiores.</p>
+                </div>
+                <!-- Concept 4 -->
+                <div class="bg-corporate-light p-6 rounded-xl border border-slate-200 hover:border-corporate-secondary transition">
+                    <div class="text-corporate-secondary mb-4"><i class="fas fa-layer-group text-3xl"></i></div>
+                    <h3 class="font-bold text-lg mb-2">Jerarquía de Necesidades</h3>
+                    <p class="text-sm text-slate-600">Clasificación de motivadores: 1. Fisiológicas, 2. Seguridad, 3. Sociales, 4. Del Yo (autoestima, competencia), 5. Realización personal.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CAUSA Y EFECTO (SECUENCIAS) -->
+    <section class="py-16 px-6 bg-corporate-dark text-white">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center text-white">Secuencias y Relaciones de Causa-Efecto</h2>
+
+            <div class="space-y-12">
+                <!-- Secuencia 1 -->
+                <div class="bg-white/5 border border-white/10 p-6 md:p-8 rounded-2xl backdrop-blur-sm">
+                    <h3 class="text-xl font-bold mb-6 text-corporate-secondary border-b border-white/10 pb-2"><i class="fas fa-recycle mr-2"></i> El Ciclo de la Motivación</h3>
+                    <div class="flex flex-col md:flex-row items-center justify-between gap-4 text-center">
+                        <div class="flex-1"><p class="text-sm font-semibold">Hombre insatisfecho</p></div>
+                        <i class="fas fa-chevron-right text-slate-500 hidden md:block"></i>
+                        <i class="fas fa-chevron-down text-slate-500 md:hidden"></i>
+                        <div class="flex-1"><p class="text-sm font-semibold">Satisface necesidad inferior</p></div>
+                        <i class="fas fa-chevron-right text-slate-500 hidden md:block"></i>
+                        <i class="fas fa-chevron-down text-slate-500 md:hidden"></i>
+                        <div class="flex-1"><p class="text-sm font-semibold text-slate-400">Pierde poder motivador</p></div>
+                        <i class="fas fa-chevron-right text-slate-500 hidden md:block"></i>
+                        <i class="fas fa-chevron-down text-slate-500 md:hidden"></i>
+                        <div class="flex-1 bg-corporate-secondary/20 p-3 rounded-lg border border-corporate-secondary/30"><p class="text-sm font-bold text-corporate-accent">Emerge necesidad de nivel superior</p></div>
+                    </div>
+                </div>
+
+                <!-- Secuencia 2 -->
+                <div class="bg-white/5 border border-white/10 p-6 md:p-8 rounded-2xl backdrop-blur-sm">
+                    <h3 class="text-xl font-bold mb-6 text-red-400 border-b border-white/10 pb-2"><i class="fas fa-biohazard mr-2"></i> Causa y Efecto del "Raquitismo Psicológico"</h3>
+                    <div class="grid md:grid-cols-4 gap-4 text-sm text-center">
+                        <div class="bg-red-900/20 p-4 rounded-xl border border-red-500/20">
+                            <i class="fas fa-industry text-2xl text-red-400 mb-2"></i>
+                            <p>Empresas limitan necesidades del Yo</p>
+                        </div>
+                        <div class="bg-red-900/30 p-4 rounded-xl border border-red-500/30">
+                            <i class="fas fa-ban text-2xl text-red-400 mb-2"></i>
+                            <p>Privación de necesidades superiores</p>
+                        </div>
+                        <div class="bg-red-900/40 p-4 rounded-xl border border-red-500/40">
+                            <i class="fas fa-head-side-virus text-2xl text-red-400 mb-2"></i>
+                            <p>Frustración y "Enfermedad" psicológica</p>
+                        </div>
+                        <div class="bg-red-900/50 p-4 rounded-xl border border-red-500/50">
+                            <i class="fas fa-angry text-2xl text-red-400 mb-2"></i>
+                            <p class="font-bold">Reacción sintomática: Indolencia y hostilidad</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Secuencia 3 -->
+                <div class="bg-white/5 border border-white/10 p-6 md:p-8 rounded-2xl backdrop-blur-sm">
+                    <h3 class="text-xl font-bold mb-6 text-green-400 border-b border-white/10 pb-2"><i class="fas fa-project-diagram mr-2"></i> Efecto de la Integración en el Control</h3>
+                    <div class="grid md:grid-cols-4 gap-4 text-sm text-center">
+                        <div class="bg-green-900/20 p-4 rounded-xl border border-green-500/20">
+                            <i class="fas fa-check-double text-2xl text-green-400 mb-2"></i>
+                            <p>Aplicación de la Teoría Y</p>
+                        </div>
+                        <div class="bg-green-900/30 p-4 rounded-xl border border-green-500/30">
+                            <i class="fas fa-handshake text-2xl text-green-400 mb-2"></i>
+                            <p>Compromiso sincero del empleado</p>
+                        </div>
+                        <div class="bg-green-900/40 p-4 rounded-xl border border-green-500/40">
+                            <i class="fas fa-user-shield text-2xl text-green-400 mb-2"></i>
+                            <p>Incremento del Autocontrol</p>
+                        </div>
+                        <div class="bg-green-900/50 p-4 rounded-xl border border-green-500/50">
+                            <i class="fas fa-unlink text-2xl text-green-400 mb-2"></i>
+                            <p class="font-bold">Eliminación de controles coercitivos</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ARGUMENTOS SECUNDARIOS CRÍTICOS -->
+    <section class="py-16 px-6 bg-slate-100">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-corporate-primary mb-2 text-center">Argumentos Secundarios Críticos</h2>
+            <p class="text-slate-500 text-center mb-12">El pensamiento analítico de McGregor frente a las prácticas comunes</p>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow border-l-4 border-corporate-secondary flex gap-4">
+                    <div class="text-corporate-secondary text-2xl pt-1"><i class="fas fa-money-bill-wave"></i></div>
+                    <div>
+                        <h4 class="font-bold text-lg mb-2">Ineficacia de "Beneficios Marginales"</h4>
+                        <p class="text-sm text-slate-600">Aumentos, salud y vacaciones rara vez motivan mayor esfuerzo. Al adquirirse solo al salir del trabajo, convierten implícitamente la labor en un castigo y el salario en la compensación por soportarlo.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow border-l-4 border-corporate-secondary flex gap-4">
+                    <div class="text-corporate-secondary text-2xl pt-1"><i class="fas fa-balance-scale"></i></div>
+                    <div>
+                        <h4 class="font-bold text-lg mb-2">Falso dilema: Gerencia Blanda o Dura</h4>
+                        <p class="text-sm text-slate-600">Ambas fallan porque parten de la Teoría X. La tolerancia excesiva no es integradora, equivale a la abdicación gerencial; la ausencia de fricciones no garantiza salud ni rentabilidad.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow border-l-4 border-corporate-secondary flex gap-4">
+                    <div class="text-corporate-secondary text-2xl pt-1"><i class="fas fa-eye-slash"></i></div>
+                    <div>
+                        <h4 class="font-bold text-lg mb-2">Ceguera Estructural (El agua para el pez)</h4>
+                        <p class="text-sm text-slate-600">La imposibilidad de aplicar la Teoría Y radica en la costumbre. Las estructuras autoritarias están tan normalizadas que el gerente no las ve, imposibilitando visualizar alternativas integradoras.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow border-l-4 border-corporate-secondary flex gap-4">
+                    <div class="text-corporate-secondary text-2xl pt-1"><i class="fas fa-horse-head"></i></div>
+                    <div>
+                        <h4 class="font-bold text-lg mb-2">El rezago de la innovación social</h4>
+                        <p class="text-sm text-slate-600">Mientras ciencias físicas avanzan velozmente (ej. energía nuclear), la gerencia sigue usando el equivalente a "coches de caballos", amoldándose al mínimo común denominador humano en vez de potenciarlo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUMMARY TABLE -->
+    <section class="py-16 px-6 bg-white border-t border-slate-200">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-2xl font-bold text-corporate-primary mb-8 text-center">Cuadro Comparativo Final</h2>
+            
+            <div class="overflow-x-auto rounded-xl shadow-lg border border-slate-200">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="bg-corporate-primary text-white text-sm uppercase tracking-wider">
+                            <th class="p-4 border-b border-white/20">Dimensión</th>
+                            <th class="p-4 border-b border-white/20 bg-slate-700">Teoría X (Tradicional)</th>
+                            <th class="p-4 border-b border-white/20 bg-corporate-secondary">Teoría Y (Moderna)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-sm divide-y divide-slate-200">
+                        <tr class="hover:bg-slate-50">
+                            <td class="p-4 font-bold text-slate-700">Actitud ante el trabajo</td>
+                            <td class="p-4 text-slate-600 bg-slate-50">Disgusto intrínseco, se evita.</td>
+                            <td class="p-4 text-slate-600">Natural, fuente de satisfacción.</td>
+                        </tr>
+                        <tr class="hover:bg-slate-50">
+                            <td class="p-4 font-bold text-slate-700">Control</td>
+                            <td class="p-4 text-slate-600 bg-slate-50">Coerción, control externo y castigo.</td>
+                            <td class="p-4 text-slate-600">Autodirección y compromiso personal.</td>
+                        </tr>
+                        <tr class="hover:bg-slate-50">
+                            <td class="p-4 font-bold text-slate-700">Responsabilidad</td>
+                            <td class="p-4 text-slate-600 bg-slate-50">Se evita, prefiere ser dirigido.</td>
+                            <td class="p-4 text-slate-600">Se busca y se acepta en condiciones adecuadas.</td>
+                        </tr>
+                        <tr class="hover:bg-slate-50">
+                            <td class="p-4 font-bold text-slate-700">Creatividad</td>
+                            <td class="p-4 text-slate-600 bg-slate-50">Poca capacidad en la mayoría.</td>
+                            <td class="p-4 text-slate-600">Ampliamente difundida en la población.</td>
+                        </tr>
+                        <tr class="hover:bg-slate-50">
+                            <td class="p-4 font-bold text-slate-700">Principio Axial</td>
+                            <td class="p-4 text-slate-600 bg-slate-50">Principio Escalar (Autoridad directa).</td>
+                            <td class="p-4 text-slate-600 font-semibold text-corporate-secondary">Principio de Integración.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="mt-8 text-center text-sm text-slate-500 font-medium">
+                <p>Infografía académica basada en los textos de Douglas McGregor y realizada por Jean Paul Bernal Rodriguez.</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
